@@ -27,10 +27,7 @@ class Configuration implements ConfigurationInterface
     {
         $treeBuilder = new TreeBuilder($this->alias);
 
-        $rootNode = method_exists($treeBuilder, 'getRootNode') ?
-            $treeBuilder->getRootNode()
-            :
-            $treeBuilder->root($this->alias); // BC layer for symfony/config 4.1 and older
+        $rootNode = $treeBuilder->getRootNode();
 
         $rootNode
 			->children()
