@@ -29,13 +29,13 @@ class GateKeeper implements VoterInterface
 	/**
 	 * Checks if the voter supports the given attribute.
 	 *
-	 * @param string $attribute An attribute
+	 * @param mixed $attribute An attribute
 	 *
 	 * @return Boolean true if this Voter supports the attribute, false otherwise
 	 */
 	public function supportsAttribute($attribute)
 	{
-		return strpos($attribute, 'GATE_') === 0;
+		return is_string($attribute) && strpos($attribute, 'GATE_') === 0;
 	}
 
 	/**
