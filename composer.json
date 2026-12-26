@@ -18,13 +18,13 @@
 		}
 	],
 	"require": {
-		"php": "^5.4 || ^7.4 || ^8.0",
+		"php": "^7.4 || ^8.0",
 		"docplanner/gatekeeper": "2.*",
-		"symfony/dependency-injection": "^2.8 || ^3.0 || ^4.0 || ^5.4 || ^6.4",
-		"symfony/http-kernel": "^2.8 || ^3.0 || ^4.0 || ^5.4 || ^6.4",
-		"symfony/config": "^2.8 || ^3.0 || ^4.0 || ^5.4 || ^6.4",
-		"symfony/security-core": "^2.8 || ^3.0 || ^4.0 || ^5.4 || ^6.4",
-		"symfony/yaml": "^2.8 || ^3.0 || ^4.0 || ^5.4 || ^6.4"
+		"symfony/dependency-injection": "^2.8 || ^3.0 || ^4.0 || ^5.4 || ^6.4 || ^7.4",
+		"symfony/http-kernel": "^2.8 || ^3.0 || ^4.0 || ^5.4 || ^6.4 || ^7.4",
+		"symfony/config": "^2.8 || ^3.0 || ^4.0 || ^5.4 || ^6.4 || ^7.4",
+		"symfony/security-core": "^2.8 || ^3.0 || ^4.0 || ^5.4 || ^6.4 || ^7.4",
+		"symfony/yaml": "^2.8 || ^3.0 || ^4.0 || ^5.4 || ^6.4 || ^7.4"
 	},
 	"autoload": {
 		"psr-4": {
@@ -36,7 +36,7 @@
 	},
 	"extra": {
 		"branch-alias": {
-			"dev-master": "3.1.x-dev"
+			"dev-master": "3.2.x-dev"
 		}
 	},
 	"require-dev": {

@@ -61,7 +61,7 @@ class GateKeeper implements VoterInterface
 	 *
 	 * @return integer either ACCESS_GRANTED, ACCESS_ABSTAIN, or ACCESS_DENIED
 	 */
-	public function vote(TokenInterface $token, $object, array $attributes)
+	public function vote(TokenInterface $token, $object, array $attributes): int
 	{
 		if (false === $this->supportsAttribute($attributes[0]))
 		{
