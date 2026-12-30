@@ -4,6 +4,10 @@
          bootstrap="vendor/autoload.php"
          colors="true"
          failOnWarning="true">
+    <php>
+        <ini name="error_reporting" value="-1"/>
+        <ini name="display_errors" value="1"/>
+    </php>
     <testsuites>
         <testsuite name="GateKeeperBundle">
             <directory>Tests</directory>

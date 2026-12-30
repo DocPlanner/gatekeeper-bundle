@@ -57,6 +57,13 @@ class GateKeeperBundleTest extends TestCase
 		$this->assertSame(VoterInterface::ACCESS_DENIED, $voter->vote($token, null, ['GATE_OFF']));
 		$this->assertSame(VoterInterface::ACCESS_ABSTAIN, $voter->vote($token, null, ['ROLE_ADMIN']));
 	}
+
+	public function testVoterAbstainsForClosure(): void
+	{
+		$voter = $this->container->get('gatekeeper.voter');
+
+		$this->assertSame(VoterInterface::ACCESS_ABSTAIN, $voter->vote(new TestToken(), null, [static function () { return true; }]));
+	}
 }
 
 class InMemoryRepository implements RepositoryInterface
